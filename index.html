@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gym Log is now Greggy</title>
+<meta http-equiv="refresh" content="0; url=https://abhi68402.github.io/greggy/">
+<script>
+// Stop the old Gym Log service worker, then send the visitor to Greggy.
+// Caches are left alone: Greggy (same site) uses the same cache names.
+(async()=>{try{if(navigator.serviceWorker){for(const r of await navigator.serviceWorker.getRegistrations())if(new URL(r.scope).pathname.startsWith('/gym-log/'))await r.unregister()}}catch(e){}
+location.replace('https://abhi68402.github.io/greggy/'+location.hash)})();
+</script>
+<style>body{background:#121417;color:#eee;font:16px system-ui;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#ff6b6b}</style>
+</head><body><p>Gym Log is now <b>Greggy</b>.<br><a href="https://abhi68402.github.io/greggy/">Open Greggy</a></p></body></html>
